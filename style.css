@@ -29,12 +29,16 @@ h1{margin:14px 0 2px;font-size:28px;color:var(--red)}
 .box p{color:#fff;margin:12px 0 0;text-align:center;font-size:16px}
 .box-close{position:absolute;top:10px;inset-inline-end:12px;width:48px;height:48px;border:0;border-radius:24px;background:#fff;color:var(--red);font-size:28px;line-height:1;cursor:pointer}
 
-/* v3: centered offers, centered button text, card on wide screens */
+/* v4: card frame on all sizes, pill buttons, centered offers */
 .ocard:first-child{margin-inline-start:auto}
 .ocard:last-child{margin-inline-end:auto}
-.btn{position:relative;justify-content:center;text-align:center;padding:0 52px}
-.btn svg{position:absolute;inset-inline-start:18px;top:50%;margin-top:-12px}
-@media (min-width:700px){
-  body{background:#efe6e1;padding:40px 16px}
-  .wrap{max-width:560px;background:var(--bg);border-radius:24px;padding:28px 32px 36px;box-shadow:0 12px 40px rgba(58,0,3,.18),0 2px 8px rgba(58,0,3,.10);border:1px solid #e6d9d3}
-}
+body{background:#efe6e1;padding:16px 14px}
+.wrap{max-width:560px;background:var(--bg);border-radius:24px;padding:20px 16px 28px;box-shadow:0 10px 32px rgba(58,0,3,.16),0 2px 6px rgba(58,0,3,.08);border:1px solid #e6d9d3}
+@media (min-width:700px){body{padding:40px 16px}.wrap{padding:28px 32px 36px;box-shadow:0 12px 40px rgba(58,0,3,.18),0 2px 8px rgba(58,0,3,.10)}}
+.links{gap:14px}
+.btn{position:relative;justify-content:center;text-align:center;padding:0 56px;min-height:58px;border:0;border-radius:999px;background:#fff;color:var(--red);box-shadow:0 3px 10px rgba(58,0,3,.16),0 1px 2px rgba(58,0,3,.10)}
+.btn svg{position:absolute;inset-inline-start:20px;top:50%;margin-top:-12px;fill:var(--red)}
+.btn::after{content:"";position:absolute;inset-inline-end:20px;top:50%;width:20px;height:20px;margin-top:-10px;opacity:.35;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%238a0008'%3E%3Ccircle cx='12' cy='5' r='2'/%3E%3Ccircle cx='12' cy='12' r='2'/%3E%3Ccircle cx='12' cy='19' r='2'/%3E%3C/svg%3E") center/contain no-repeat}
+.btn.primary{background:var(--red);color:#fff;box-shadow:0 6px 16px rgba(138,0,8,.40),0 1px 3px rgba(58,0,3,.2)}
+.btn.primary svg{fill:#fff}
+.btn.primary::after{opacity:.55;filter:brightness(0) invert(1)}
